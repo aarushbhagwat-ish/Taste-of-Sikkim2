@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Taste of Sikkim · Tibetan &amp; Sikkimese cafe in Shimla</title>
+<meta name="description" content="Calm, aesthetic Tibetan and Sikkimese cafe on New Shimla Road, Shimla. Momos, thukpa, noodles, coffee and more. Open 11:30 AM to 9 PM.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+  <a href="#home" aria-label="The Taste of Sikkim - top of page"><img class="logo" src="images/logo.png" alt="The Taste of Sikkim - from Kuki's kitchen"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  <ul>
+    <li><a class="link" href="#home">Home</a></li>
+    <li><a class="link" href="#about">About</a></li>
+    <li><a class="link" href="#showcase">Showcase</a></li>
+    <li><a class="link" href="#menu">Menu</a></li>
+    <li><a class="link" href="#visit">Visit Us</a></li>
+  </ul>
+</div></header>
+
+<!-- HOME -->
+<section id="home" class="hero"><div class="wrap">
+  <div class="flags"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="status" data-status><span class="dot"></span><span class="txt">Checking hours…</span></div>
+  <h1>The Taste of Sikkim</h1>
+  <p class="tag">Warm bowls, steaming momos and slow afternoons, from Kuki's kitchen to a quiet corner of Shimla.</p>
+  <a class="btn fill" href="#menu">Explore the Menu</a><a class="btn ghost" href="#visit">Find Us</a>
+</div></section>
+
+<div class="wrap"><div class="facts">
+  <div class="fact reveal"><b>₹200 – ₹400</b><span>Average spend per person</span></div>
+  <div class="fact reveal"><b>11:30 AM – 9 PM</b><span>Open every day</span></div>
+  <div class="fact reveal"><b>New Shimla Road</b><span>BCS, Shimla</span></div>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+  <div class="split">
+    <img class="reveal" src="images/cafe1.jpg" alt="Cafe entrance with Kuki's Kitchen sign and colourful prayer flags" loading="lazy">
+    <div class="reveal"><p class="eyebrow">Our story</p><h2>Himalayan comfort, from Kuki's kitchen</h2>
+    <p>The Taste of Sikkim is a small cafe on New Shimla Road serving the comfort food of Sikkim and Tibet. Broths are simmered slowly, noodles are tossed hot and momos come steaming with a fiery dip.</p>
+    <p>The space matters as much as the food. Prayer flags, warm wood, hanging lamps and a wall of travellers' memories make every visit feel like a pause from the day.</p></div>
+  </div>
+  <div class="cards">
+    <div class="card reveal"><h3>Tibetan &amp; Sikkimese</h3><p>Thukpa, thenthuk, phaley and more, made fresh.</p></div>
+    <div class="card reveal"><h3>Pocket friendly</h3><p>Most meals fall between ₹200 and ₹400.</p></div>
+    <div class="card reveal"><h3>Coffee &amp; matcha</h3><p>Hot and iced coffee, matcha lattes, frappes and mocktails.</p></div>
+    <div class="card reveal"><h3>Peaceful vibe</h3><p>Soft lights, wooden tables and prayer flags overhead.</p></div>
+  </div>
+</div></section>
+
+<!-- SHOWCASE -->
+<section id="showcase" class="bg-cream"><div class="wrap">
+  <div class="center"><p class="eyebrow">Showcase</p><h2>Taste it. See it.</h2></div>
+  <h3 class="sub">From our kitchen</h3>
+  <div class="masonry">
+    <figure data-lb="food"><img src="images/food1.jpg" alt="Momos in creamy orange gravy" loading="lazy"><figcaption>Momos in gravy</figcaption></figure>
+    <figure data-lb="food"><img src="images/food2.jpg" alt="Steamed momos with dip and a bowl of soup" loading="lazy"><figcaption>Steamed momos</figcaption></figure>
+    <figure data-lb="food"><img src="images/food3.jpg" alt="Stir-fried noodles" loading="lazy"><figcaption>Noodles</figcaption></figure>
+    <figure data-lb="food"><img src="images/food4.jpg" alt="Thukpa with vegetables" loading="lazy"><figcaption>Thukpa</figcaption></figure>
+  </div>
+  <h3 class="sub">Inside the cafe</h3>
+  <div class="masonry">
+    <figure data-lb="cafe"><img src="images/cafe1.jpg" alt="Cafe entrance with prayer flags" loading="lazy"><figcaption>The entrance</figcaption></figure>
+    <figure data-lb="cafe"><img src="images/cafe2.jpg" alt="Cafe interior with wooden benches" loading="lazy"><figcaption>Seating area</figcaption></figure>
+    <figure data-lb="cafe"><img src="images/cafe3.jpg" alt="Bright corner with plants and photo wall" loading="lazy"><figcaption>The memory wall</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- MENU -->
+<section id="menu"><div class="wrap">
+  <div class="center"><p class="eyebrow">Menu</p><h2>What's cooking</h2><p class="lead">Prices in Indian rupees (₹). Pick a category or search for a dish.</p></div>
+  <div class="menu-tools" id="menu-tabs"></div>
+  <input class="search" id="menu-search" type="search" placeholder="Search the menu, e.g. thukpa, mango, paneer…" aria-label="Search menu">
+  <div class="legend"><span><i class="veg"></i>Veg</span><span><i class="nv"></i>Non-veg (egg or chicken)</span></div>
+  <div class="menu-grid" id="menu-grid"></div>
+  <p class="none" id="none">No dishes match your search.</p>
+  <details class="orig">
+    <summary>View the original printed menu</summary>
+    <div class="cards-original">
+      <img data-lb="menu" src="images/menu1.jpg" alt="Menu: mocktails and milk frappe" loading="lazy">
+      <img data-lb="menu" src="images/menu2.jpg" alt="Menu: iced coffee, hot coffee, beverages" loading="lazy">
+      <img data-lb="menu" src="images/menu3.jpg" alt="Menu: thukpa, thenthuk, phaley, fried rice" loading="lazy">
+      <img data-lb="menu" src="images/menu4.jpg" alt="Menu: breakfast and salad" loading="lazy">
+      <img data-lb="menu" src="images/menu5.jpg" alt="Menu: iced matcha latte" loading="lazy">
+    </div>
+  </details>
+</div></section>
+
+<!-- VISIT -->
+<section id="visit" class="bg-cream"><div class="wrap">
+  <div class="center"><p class="eyebrow">Visit us</p><h2>Come hungry, stay a while</h2></div>
+  <div class="contact-grid">
+    <div class="info">
+      <p><b>Address</b>The Taste of Sikkim<br>New Shimla Road, BCS<br>Shimla, Himachal Pradesh</p>
+      <p><b>Opening hours</b></p>
+      <table class="hours"><tr><td>Monday – Sunday</td><td>11:30 AM – 9:00 PM</td></tr></table>
+      <p style="margin-top:18px"><b>Average spend</b>₹200 – ₹400 per person</p>
+      <p><a class="btn fill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Taste+of+Sikkim+New+Shimla+BCS+Shimla">Get directions</a></p>
+    </div>
+    <form id="contact-form" data-endpoint="https://formspree.io/f/YOUR_FORM_ID">
+      <h3 style="font-size:1.8rem;color:var(--maroon)">Send us a message</h3>
+      <label for="n">Your name</label><input id="n" name="name" required>
+      <label for="e">Email</label><input id="e" name="email" type="email" required>
+      <label for="m">Message</label><textarea id="m" name="message" required></textarea>
+      <p style="margin-top:18px"><button class="btn fill" type="submit">Send message</button></p>
+      <div class="msg" id="form-msg" role="status"></div>
+    </form>
+  </div>
+  <div class="map"><iframe title="Map of The Taste of Sikkim, New Shimla" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=New+Shimla+BCS+Shimla+Himachal+Pradesh&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <img src="images/logo.png" alt="The Taste of Sikkim">
+    <div>New Shimla Road, BCS, Shimla, Himachal Pradesh<br>Open daily · 11:30 AM – 9:00 PM</div>
+    <div><a href="#about">About</a> · <a href="#showcase">Showcase</a> · <a href="#menu">Menu</a> · <a href="#visit">Visit Us</a></div>
+  </div>
+  <p class="copy">Student website project for The Taste of Sikkim, built with the owner's permission. Photos and menu belong to the cafe.</p>
+</div></footer>
+<div class="lb" role="dialog" aria-label="Image viewer"><button class="x" aria-label="Close">&times;</button><button class="p" aria-label="Previous">&#8249;</button><img alt=""><button class="n" aria-label="Next">&#8250;</button></div>
+<script src="js/main.js"></script>
+</body></html>
